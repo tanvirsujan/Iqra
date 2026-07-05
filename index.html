@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Iqra — Web Designer</title>
+<meta name="description" content="Iqra — a web designer portfolio. Credentials, projects, services and profiles in one place." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav__logo">Iqra</div>
+  <nav class="nav__links">
+    <a href="#home" class="active">Home</a>
+    <a href="#about">About</a>
+    <a href="#works">Works</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a href="#contact" class="btn btn--pill">Let's talk</a>
+  <button class="nav__burger" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<main class="grid">
+
+  <!-- Profile card -->
+  <section class="card card--profile" id="home">
+    <div class="profile__photo">
+      <img src="assets/hero-portrait.jpg" alt="Portrait of Iqra, web designer" />
+    </div>
+    <div class="profile__info">
+      <span class="eyebrow">A Web Designer</span>
+      <h1>Iqra<span class="dot">.</span></h1>
+      <p>I am a Web Designer based in Dhaka, Bangladesh.</p>
+      <a href="#about" class="icon-arrow" aria-label="Learn more"><i data-icon="arrow-up-right"></i></a>
+    </div>
+  </section>
+
+  <div class="stack stack--top">
+    <!-- Marquee ticker -->
+    <div class="ticker">
+      <div class="ticker__track">
+        <span>1ST WORK AND <b>FEATURED</b></span>
+        <span class="dotsep">•</span>
+        <span>LATEST WORK AND <b>FEATURED</b></span>
+        <span class="dotsep">•</span>
+        <span>1ST WORK AND <b>FEATURED</b></span>
+        <span class="dotsep">•</span>
+        <span>LATEST WORK AND <b>FEATURED</b></span>
+        <span class="dotsep">•</span>
+      </div>
+    </div>
+
+    <div class="row row--two">
+      <!-- Credentials -->
+      <section class="card card--credentials" id="about">
+        <div class="signature" aria-hidden="true">
+          <svg viewBox="0 0 160 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M8 40C20 10 28 10 34 30C38 44 44 20 52 20C60 20 58 46 68 46C80 46 78 12 92 12C104 12 100 42 112 42C122 42 122 24 132 24C140 24 138 36 150 30" stroke="white" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="card__foot">
+          <div>
+            <span class="eyebrow">More About Me</span>
+            <h3>Credentials</h3>
+          </div>
+          <a href="#about" class="icon-arrow" aria-label="View credentials"><i data-icon="arrow-up-right"></i></a>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section class="card card--projects" id="works">
+        <div class="showcase">
+          <span class="showcase__watermark">MY WORKS</span>
+          <div class="showcase__browser">
+            <div class="browser__dots"><span></span><span></span><span></span></div>
+            <div class="browser__body">
+              <div class="browser__badge">MEDITATION<br>COURSE</div>
+            </div>
+          </div>
+        </div>
+        <div class="card__foot">
+          <div>
+            <span class="eyebrow">Showcase</span>
+            <h3>Projects</h3>
+          </div>
+          <a href="#works" class="icon-arrow" aria-label="View projects"><i data-icon="arrow-up-right"></i></a>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <!-- Row two -->
+  <section class="card card--blog">
+    <div class="blog__mark" aria-hidden="true">
+      <svg viewBox="0 0 48 48" width="40" height="40">
+        <circle cx="14" cy="24" r="10" fill="#EA4335"/>
+        <polygon points="30,8 44,32 16,32" fill="#4285F4"/>
+        <polygon points="26,20 40,44 12,44" fill="#FBBC05"/>
+      </svg>
+    </div>
+    <div class="card__foot">
+      <div>
+        <span class="eyebrow">Blog</span>
+        <h3>GFonts</h3>
+      </div>
+      <a href="#" class="icon-arrow" aria-label="Open blog"><i data-icon="arrow-up-right"></i></a>
+    </div>
+  </section>
+
+  <section class="card card--services">
+    <div class="services__icons">
+      <span class="svc-icon"><i data-icon="camera"></i></span>
+      <span class="svc-icon"><i data-icon="user"></i></span>
+      <span class="svc-icon"><i data-icon="globe"></i></span>
+      <span class="svc-icon"><i data-icon="hourglass"></i></span>
+    </div>
+    <div class="card__foot card__foot--inline">
+      <div>
+        <span class="eyebrow">Specialization</span>
+        <h3>Services Offering</h3>
+      </div>
+      <a href="#" class="icon-arrow" aria-label="View services"><i data-icon="arrow-up-right"></i></a>
+    </div>
+  </section>
+
+  <section class="card card--profiles">
+    <div class="profiles__icons">
+      <span class="soc-icon"><i data-icon="dribbble"></i></span>
+      <span class="soc-icon"><i data-icon="twitter"></i></span>
+    </div>
+    <div class="card__foot">
+      <div>
+        <span class="eyebrow">Stay With Me</span>
+        <h3>Profiles</h3>
+      </div>
+      <a href="#" class="icon-arrow" aria-label="View profiles"><i data-icon="arrow-up-right"></i></a>
+    </div>
+  </section>
+
+  <!-- Row three -->
+  <div class="stats">
+    <div class="stat">
+      <span class="stat__num">07</span>
+      <span class="stat__label">Years<br>Experience</span>
+    </div>
+    <div class="stat">
+      <span class="stat__num">+125</span>
+      <span class="stat__label">Clients<br>Worldwide</span>
+    </div>
+    <div class="stat">
+      <span class="stat__num">+210</span>
+      <span class="stat__label">Total<br>Projects</span>
+    </div>
+  </div>
+
+  <section class="card card--cta" id="contact">
+    <span class="sparkle" aria-hidden="true"><i data-icon="sparkle"></i></span>
+    <h2>Let's<br>work <span class="accent">together.</span></h2>
+    <a href="mailto:hello@iqra.dev" class="icon-arrow" aria-label="Get in touch"><i data-icon="arrow-up-right"></i></a>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer__logo">Iqra</div>
+  <nav class="footer__nav">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#works">Works</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <p class="footer__copy">© <span id="year"></span> All rights reserved by Iqra</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
